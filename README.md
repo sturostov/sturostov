@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/API_coverage-82%25_%E2%86%92_95%25-00FF9F?style=for-the-badge&labelColor=0d1117" alt="API coverage: 82% → 95%"/>
 <img src="https://img.shields.io/badge/test_run-60_%E2%86%92_25_min-00FF9F?style=for-the-badge&labelColor=0d1117" alt="test run: 60 → 25 min"/>
 <img src="https://img.shields.io/badge/flaky_tests-~12%25_%E2%86%92_~4%25-00FF9F?style=for-the-badge&labelColor=0d1117" alt="flaky tests: ~12% → ~4%"/>
-<img src="https://img.shields.io/badge/CI_feedback-2_d_%E2%86%92_6_h-00FF9F?style=for-the-badge&labelColor=0d1117" alt="CI feedback: 2 d → 6 h"/>
+<img src="https://img.shields.io/badge/failed_run_reaction-~8_%E2%86%92_~2_h-00FF9F?style=for-the-badge&labelColor=0d1117" alt="failed-run reaction: ~8 → ~2 h"/>
 </p>
 
 </div>
@@ -26,7 +26,7 @@ Role      : Fullstack QA Engineer 🔬
 Company   : ETNA Software
 Location  : Argentina 🇦🇷 | Buenos Aires
 Focus     : Test automation + AI in QA 🤖
-Language  : Russian: Native | English: B2 | Spanish: A2
+Language  : Russian: Native | English: B1 | Spanish: A2
 Status    : [■■■■■■■■■░] HUNTING BUGS...
 ```
 
@@ -90,7 +90,6 @@ Status    : [■■■■■■■■■░] HUNTING BUGS...
 + 2,200+ API & E2E autotests on critical trading flows
 + API endpoint coverage 82% → 95%, checked on every Jenkins build
 + Test run 60 → 25 min, flaky tests ~12% → ~4%
-+ Feedback on major changes: 2 days → 6 hours via CI/CD
 + Reaction to failed runs: ~8 → ~2 hours with Slack/Email alerts
 + Claude Code & Cursor in team QA: agent skills for test plans, cases, autotests
 + Agents connected to Jenkins, Azure DevOps, Wiki and Postman via MCP
